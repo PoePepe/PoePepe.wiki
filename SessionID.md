@@ -13,7 +13,7 @@
 <h3>4. INPUT</h3>
 <p>　　Enter the SessionID to settings.</p>
 <hr>
-<h2>href="#chrome">Chrome</h2>
+<h2><ahref="#chrome"> </a>Chrome</h2>
 <ol>
 <li>Press the F12 key.</li>
 <li>Select the "Application".</li>
